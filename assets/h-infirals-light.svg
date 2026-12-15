@@ -1,7 +1,7 @@
-<svg width="344" height="44" viewBox="0 0 344 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="732" height="48" viewBox="0 0 732 48" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Caveat", cursive, Georgia, serif; font-style: italic; }
+    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive, Georgia, serif; font-style: italic; }
   </style>
-  <path d="M 6 33 Q 172 28 330 34" stroke="#facc15" stroke-width="11" stroke-linecap="round" stroke-opacity="0.48"/>
-  <text x="10" y="31" fill="#18181b" font-size="23" font-weight="500" letter-spacing="0.2" class="hand">building infirals ~</text>
+  <path d="M 8 36 Q 366 31 716 37" stroke="#facc15" stroke-width="12" stroke-linecap="round" stroke-opacity="0.52"/>
+  <text x="12" y="34" fill="#18181b" font-size="25" font-weight="600" letter-spacing="0.2" class="hand">INFIRALS · gaming, esports &amp; creators ~</text>
 </svg>
