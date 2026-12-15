@@ -1,0 +1,7 @@
+<svg width="348" height="48" viewBox="0 0 348 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive, Georgia, serif; font-style: italic; }
+  </style>
+  <path d="M 8 36 Q 174 31 332 37" stroke="#facc15" stroke-width="12" stroke-linecap="round" stroke-opacity="0.34"/>
+  <text x="12" y="34" fill="#f4f4f5" font-size="25" font-weight="600" letter-spacing="0.2" class="hand">a little about me ~</text>
+</svg>
