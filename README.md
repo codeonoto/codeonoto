@@ -1,137 +1,226 @@
 <div align="center">
   <a href="https://sb.infirals.in">
-    <img src="./assets/pixel-hero.png" alt="Deepanshu Sahu — Founder & Builder of INFIRALS and xSkill" width="100%" />
+    <img src="./assets/ink-hero.png" alt="Hi, I'm Deepanshu!" width="100%" />
   </a>
+</div>
+
+<br /><br />
+
+<div align="center">
+  <a href="https://sb.infirals.in"><img src="./assets/btn-portfolio.svg" height="52" alt="Portfolio — sb.infirals.in" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://infirals.in"><img src="./assets/btn-infirals.svg" height="52" alt="INFIRALS — infirals.in" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://xskill.infirals.in"><img src="./assets/btn-xskill.svg" height="52" alt="xSkill — xskill.infirals.in" /></a>
 
   <br /><br />
 
-  <a href="https://sb.infirals.in"><img src="https://img.shields.io/badge/portfolio-sb.infirals.in-fef08a?style=flat-square&logo=sparkles&logoColor=18181b&labelColor=18181b" alt="Portfolio" /></a>
-  &nbsp;
-  <a href="https://infirals.in"><img src="https://img.shields.io/badge/infirals-infirals.in-facc15?style=flat-square&logo=gamepad&logoColor=18181b&labelColor=18181b" alt="INFIRALS" /></a>
-  &nbsp;
-  <a href="https://xskill.infirals.in"><img src="https://img.shields.io/badge/xskill-open_education-86efac?style=flat-square&logo=bookstack&logoColor=18181b&labelColor=18181b" alt="xSkill" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/deepanshusahu0412/"><img src="https://img.shields.io/badge/linkedin-deepanshusahu0412-93c5fd?style=flat-square&logo=linkedin&logoColor=18181b&labelColor=18181b" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="https://www.youtube.com/@SBlockGamer"><img src="https://img.shields.io/badge/youtube-@SBlockGamer_23K+-fca5a5?style=flat-square&logo=youtube&logoColor=18181b&labelColor=18181b" alt="YouTube" /></a>
+  <a href="https://www.linkedin.com/in/deepanshusahu0412/"><img src="./assets/btn-linkedin.svg" height="52" alt="LinkedIn — deepanshusahu0412" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@SBlockGamer"><img src="./assets/btn-youtube.svg" height="52" alt="YouTube — @SBlockGamer" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:onoto@infirals.in"><img src="./assets/btn-email.svg" height="52" alt="Email — onoto@infirals.in" /></a>
 </div>
+
+<br /><br />
+
+---
 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-hey-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/h-hey-light.svg" />
-  <img alt="hey, i'm deepanshu" src="./assets/h-hey-dark.svg" height="40" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/h-about-light.svg" />
+  <img alt="a little about me" src="./assets/h-about-dark.svg" height="44" />
 </picture>
 
-Most people on the internet know me as SBlock. I started writing code back in Class 7 and never really stopped. Right now I am doing my M.Tech in Computer Science in India, preparing for UGC NET JRF, and spending most of my mornings shipping web platforms from scratch. Outside code, I geek out over astrophysics and grew [@SBlockGamer](https://www.youtube.com/@SBlockGamer) to 23K+ subscribers on YouTube.
+<br /><br />
+
+I started writing code back in **Class 7** and fell in love with building things people can actually open and use. Most of my days go into designing, coding, and shipping web platforms end to end under [**INFIRALS**](https://infirals.in) and [**xSkill**](https://xskill.infirals.in).
+
+- **Full-stack product engineering:** I build fast, clean web apps with `Next.js`, `React`, `TypeScript`, `Tailwind CSS`, `GSAP`, `Three.js`, and `Supabase (PostgreSQL)`.
+- **Gaming & interactive worlds:** Beyond the web, I work with **Unreal Engine**, **Blender**, and custom **Minecraft server systems**.
+- **Creator side:** Grew [**@SBlockGamer**](https://www.youtube.com/@SBlockGamer) to **23K+ subscribers** on YouTube through gaming worlds, videos, and community events.
+- **Open to collaborations:** Always happy to chat about **web engineering**, **Indian esports tech**, **open education**, or creative builds.
+
+<br /><br />
+
+---
 
 <br />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-infirals-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/h-infirals-light.svg" />
+  <img alt="INFIRALS — gaming, esports and creators" src="./assets/h-infirals-dark.svg" height="44" />
+</picture>
+
+<br /><br />
+
 <table>
   <tr>
-    <td width="68%" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/h-infirals-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/h-infirals-light.svg" />
-        <img alt="building infirals" src="./assets/h-infirals-dark.svg" height="38" />
-      </picture>
+    <td width="62%" valign="top">
       <p>
-        Started <a href="https://infirals.in">infirals.in</a> in 2023 because I wanted a real home for Indian gamers and creators. What began with Minecraft servers has turned into a full web platform.
+        I started <a href="https://infirals.in"><strong>infirals.in</strong></a> in <strong>2023</strong> as a real home for Indian gamers and content creators. What began around Minecraft servers has grown into a full multi-product platform connected by <ins>one shared INFIRALS account</ins>.
       </p>
-      <p>
-        Today our live <a href="https://infirals.in/esports">Esports Hub</a> tracks schedules, match stats, rankings, and past results across seven games (BGMI, PUBG Mobile, Free Fire MAX, COD Mobile, VALORANT, CS2, and PUBG PC). We also host community and offline LAN events, publish gaming news and server guides, archive our <a href="https://infirals.in/realms">Minecraft Realms</a> worlds, and run a <a href="https://infirals.in/creators">Creators Program</a> for collaborations and sponsorships.
-      </p>
-      <p>
-        <em>Coming up next:</em> <a href="https://infirals.in/xstudios">xStudio</a> (a freelance space for creators and businesses), a Minecraft server and plugin hub, and the <a href="https://infirals.in/store">INFIRALS Store</a>.
-      </p>
+      <br />
+      <p><strong>What is live right now:</strong></p>
+      <ul>
+        <li><a href="https://infirals.in/esports"><strong>Live Esports Hub</strong></a> — live feeds, tournament schedules, match stats, rankings, and past results across <strong>7 games</strong> (<code>BGMI</code>, <code>PUBG Mobile</code>, <code>Free Fire MAX</code>, <code>COD Mobile</code>, <code>VALORANT</code>, <code>CS2</code>, and <code>PUBG PC</code>).</li>
+        <li><strong>Offline LAN &amp; Community Events</strong> — organizing tournaments and spotlighting Indian competitive gaming.</li>
+        <li><a href="https://infirals.in/creators"><strong>Creators Program</strong></a> — helping official creators collaborate on events, grow channels, and connect with sponsorships.</li>
+        <li><a href="https://infirals.in/realms"><strong>Minecraft Realms &amp; Editorial</strong></a> — our archived SMP worlds (<code>INFIRALS SMP</code>, <code>Half Heart SMP</code>, <code>Spirals MC</code>) plus <strong>125+</strong> gaming news stories and technical server guides.</li>
+      </ul>
+      <br />
+      <p><strong>What we are building next:</strong></p>
+      <ul>
+        <li><a href="https://infirals.in/xstudios"><strong>xStudio</strong></a> — a freelance marketplace connecting creators, gaming communities, and businesses with editors, designers, and developers.</li>
+        <li><strong>Minecraft Server &amp; Plugin Hub</strong> — a dedicated place for server voting, rankings, resource packs, and plugins.</li>
+        <li><a href="https://infirals.in/store"><strong>INFIRALS Store</strong></a> — official community merchandise.</li>
+      </ul>
     </td>
-    <td width="32%" align="center" valign="middle">
+    <td width="38%" align="center" valign="middle">
       <a href="https://infirals.in">
-        <img src="./assets/sticker-infirals.png" alt="Deepanshu INFIRALS retro pixel sticker" width="220" />
+        <img src="./assets/ink-infirals.png" alt="Deepanshu INFIRALS gaming and cat illustration" width="290" />
       </a>
+      <br /><br />
+      <a href="https://infirals.in"><code>infirals.in</code></a> &nbsp;·&nbsp; <a href="https://infirals.in/esports"><code>/esports</code></a> &nbsp;·&nbsp; <a href="https://infirals.in/creators"><code>/creators</code></a>
     </td>
   </tr>
 </table>
 
+<br /><br />
+
+---
+
 <br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-xskill-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/h-xskill-light.svg" />
+  <img alt="xSkill — open education without paywalls" src="./assets/h-xskill-dark.svg" height="44" />
+</picture>
+
+<br /><br />
 
 <table>
   <tr>
-    <td width="32%" align="center" valign="middle">
+    <td width="38%" align="center" valign="middle">
       <a href="https://xskill.infirals.in">
-        <img src="./assets/sticker-xskill.png" alt="Deepanshu xSkill retro pixel sticker" width="220" />
+        <img src="./assets/ink-xskill.png" alt="Deepanshu xSkill study desk and cat illustration" width="290" />
       </a>
+      <br /><br />
+      <a href="https://xskill.infirals.in/notes"><code>/notes</code></a> &nbsp;·&nbsp; <a href="https://xskill.infirals.in/practice"><code>/practice</code></a> &nbsp;·&nbsp; <a href="https://xskill.infirals.in/pyq"><code>/pyq</code></a> &nbsp;·&nbsp; <a href="https://xskill.infirals.in/books/3d"><code>/books/3d</code></a>
     </td>
-    <td width="68%" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/h-xskill-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/h-xskill-light.svg" />
-        <img alt="building xskill" src="./assets/h-xskill-dark.svg" height="38" />
-      </picture>
+    <td width="62%" valign="top">
       <p>
-        Most Indian study sites feel rough, ad-heavy, or locked behind a sign-up wall. So under INFIRALS, I built <a href="https://xskill.infirals.in">xSkill</a> as a quiet, open notebook anyone can read right away.
+        Most Indian study sites are cluttered with ads, rough notes, or forced login popups. Under INFIRALS, I built <a href="https://xskill.infirals.in"><strong>xSkill</strong></a> as a calm, <ins>100% open study workspace with zero login wall</ins>.
       </p>
-      <p>
-        Right now it holds 31 subjects and 991 <a href="https://xskill.infirals.in/notes">chapter notes</a> for CBSE Classes 8 to 12 and computer science (C, C++, Java, Python, JavaScript, and SQL) with Hinglish explanations and real verified code outputs. You can also take 719 <a href="https://xskill.infirals.in/practice">quizzes and timed OMR mock tests</a>, read 128 official CBSE, JEE Main, NCERT, and GATE <a href="https://xskill.infirals.in/pyq">past papers</a> next to their marking schemes in a split-view reader, or wander around 41 books in a walkable <a href="https://xskill.infirals.in/books/3d">3D library</a>.
-      </p>
-      <p>
-        <em>Optional INFIRALS sign-in</em> unlocks study analytics, weak-topic tracking, a sticky-note weekly timetable, and shareable progress cards.
-      </p>
+      <br />
+      <p><strong>Live library today:</strong></p>
+      <ul>
+        <li><a href="https://xskill.infirals.in/notes"><strong>Open Study Notes</strong></a> — <strong>31 subjects</strong> and <strong>991 chapter notes</strong> covering CBSE Classes 8 to 12 plus Computer Science (<code>C</code>, <code>C++</code>, <code>Java</code>, <code>Python</code>, <code>JavaScript</code>, <code>SQL</code>) with Hinglish intuition and verified code outputs.</li>
+        <li><a href="https://xskill.infirals.in/practice"><strong>Practice Arena &amp; CBT Mocks</strong></a> — <strong>719 quizzes</strong>, <strong>10 full-syllabus timed OMR mocks</strong>, and <strong>3,080 server-graded questions</strong> with optional <code>+4 / -1</code> marking.</li>
+        <li><a href="https://xskill.infirals.in/pyq"><strong>Official PYQ Workbench</strong></a> — <strong>128 verified CBSE, JEE Main, NCERT &amp; GATE past papers</strong> paired with official marking schemes inside a split-view browser PDF reader.</li>
+        <li><a href="https://xskill.infirals.in/books/3d"><strong>Books &amp; Walkable 3D Library</strong></a> — <strong>41 curated books</strong> (20 free official editions) across <strong>3 interactive Three.js reading rooms</strong>.</li>
+        <li><strong>Personal Study Studio (Optional Free SSO)</strong> — analytics, weak-subject tracking, sticky-note weekly timetable, and shareable stationery progress cards.</li>
+      </ul>
     </td>
   </tr>
 </table>
+
+<br /><br />
+
+---
 
 <br />
 
-<table>
-  <tr>
-    <td width="66%" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/h-craft-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/h-craft-light.svg" />
-        <img alt="tools, worlds and off-screen" src="./assets/h-craft-dark.svg" height="38" />
-      </picture>
-      <p>
-        On the web side, I reach for Next.js, React, TypeScript, Tailwind CSS, GSAP, Three.js, and Supabase with PostgreSQL. On the game dev side, I enjoy building worlds in Unreal Engine, Blender, and Minecraft server engineering.
-      </p>
-      <p>
-        <img src="https://skillicons.dev/icons?i=nextjs,ts,react,tailwind,nodejs,supabase,postgres,threejs&perline=8" height="36" alt="Web Stack" />
-        <br />
-        <img src="https://skillicons.dev/icons?i=py,cpp,unreal,blender,figma,git,vercel,linux&perline=8" height="36" alt="Tools and Game Dev" />
-      </p>
-      <p>
-        When I step away from VS Code, I am usually filming or editing for <a href="https://www.youtube.com/@SBlockGamer">@SBlockGamer</a>, reading about black holes and space, or hanging out on Discord.
-      </p>
-    </td>
-    <td width="34%" align="center" valign="middle">
-      <a href="https://sb.infirals.in">
-        <img src="./assets/sticker-coding.png" alt="Deepanshu late-night coding and pixel cat sticker" width="230" />
-      </a>
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/h-stack-light.svg" />
+  <img alt="tech stack and tools I ship with" src="./assets/h-stack-dark.svg" height="44" />
+</picture>
+
+<br /><br />
+
+<div align="center">
+
+| Area | Stack & Tools |
+| :--- | :--- |
+| **Frontend & UI** | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,threejs" height="38" alt="Frontend" /> |
+| **Backend & Data** | <img src="https://skillicons.dev/icons?i=supabase,postgres,nodejs,express,mongodb,prisma" height="38" alt="Backend" /> |
+| **Languages & Game Dev** | <img src="https://skillicons.dev/icons?i=cpp,py,unreal,blender" height="38" alt="Game Dev" /> |
+| **Design, Infra & Workflow** | <img src="https://skillicons.dev/icons?i=figma,git,github,vercel,linux,vscode" height="38" alt="Workflow" /> |
+
+</div>
+
+<br /><br />
+
+---
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/h-stats-light.svg" />
+  <img alt="github streak and activity" src="./assets/h-stats-dark.svg" height="44" />
+</picture>
+
+<br /><br />
+
+<div align="center">
+  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=codeonoto&theme=transparent&stroke=3f3f46&ring=facc15&fire=f59e0b&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=facc15&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" />
+
+  <br /><br />
+
+  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api?username=codeonoto&show_icons=true&count_private=true&theme=transparent&title_color=facc15&icon_color=86efac&text_color=a1a1aa&border_color=3f3f46" alt="GitHub Stats" />
+  &nbsp;&nbsp;&nbsp;
+  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=codeonoto&layout=compact&langs_count=8&hide=HTML,CSS,Jupyter%20Notebook&theme=transparent&title_color=facc15&text_color=a1a1aa&border_color=3f3f46" alt="Top Languages" />
+</div>
+
+<br /><br />
+
+---
 
 <br />
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/h-hi-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/h-hi-light.svg" />
-    <img alt="say hi around the web" src="./assets/h-hi-dark.svg" height="36" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/h-connect-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/h-connect-light.svg" />
+    <img alt="let's connect" src="./assets/h-connect-dark.svg" height="42" />
   </picture>
 
+  <br /><br />
+
+  <a href="https://sb.infirals.in">
+    <img src="./assets/ink-peace.png" alt="Deepanshu peace sign" width="104" />
+  </a>
+
+  <br /><br />
+
   <p>
-    <a href="https://sb.infirals.in">portfolio</a> &nbsp;·&nbsp;
-    <a href="https://infirals.in">infirals</a> &nbsp;·&nbsp;
-    <a href="https://xskill.infirals.in">xskill</a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/deepanshusahu0412/">linkedin</a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/company/infirals/">infirals linkedin</a> &nbsp;·&nbsp;
-    <a href="https://www.crunchbase.com/organization/infirals">crunchbase</a> &nbsp;·&nbsp;
-    <a href="https://peerlist.io/onoto0409">peerlist</a> &nbsp;·&nbsp;
-    <a href="https://www.youtube.com/@SBlockGamer">youtube</a> &nbsp;·&nbsp;
-    <a href="https://x.com/real_sblock">x</a> &nbsp;·&nbsp;
-    <a href="https://www.instagram.com/infirals/">instagram</a> &nbsp;·&nbsp;
-    <a href="mailto:onoto@infirals.in">onoto@infirals.in</a>
+    <a href="https://sb.infirals.in"><strong>Portfolio</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://infirals.in"><strong>INFIRALS</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://xskill.infirals.in"><strong>xSkill</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/deepanshusahu0412/"><strong>LinkedIn</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://www.linkedin.com/company/infirals/"><strong>INFIRALS LinkedIn</strong></a>
+  </p>
+  <p>
+    <a href="https://www.crunchbase.com/organization/infirals"><strong>Crunchbase</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://peerlist.io/onoto0409"><strong>Peerlist</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://www.youtube.com/@SBlockGamer"><strong>YouTube (@SBlockGamer)</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://x.com/real_sblock"><strong>X (@real_sblock)</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://www.instagram.com/infirals/"><strong>Instagram</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="mailto:onoto@infirals.in"><strong>onoto@infirals.in</strong></a>
   </p>
 </div>
