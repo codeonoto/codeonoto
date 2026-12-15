@@ -1,0 +1,7 @@
+<svg width="552" height="44" viewBox="0 0 552 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Caveat", cursive, Georgia, serif; font-style: italic; }
+  </style>
+  <path d="M 6 33 Q 276 28 538 34" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-opacity="0.48"/>
+  <text x="10" y="31" fill="#18181b" font-size="23" font-weight="500" letter-spacing="0.2" class="hand">tools, worlds &amp; off-screen ~</text>
+</svg>
