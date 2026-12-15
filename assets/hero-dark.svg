@@ -1,0 +1,132 @@
+<svg width="920" height="310" viewBox="0 0 920 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bhGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/>
+      <stop offset="32%" stop-color="#f59e0b" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#ea580c" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.15"/>
+      <stop offset="28%" stop-color="#f59e0b" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#fef08a" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#f59e0b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="subtleGrid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#23232a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#23232a" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="918" height="308" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+    @keyframes orbitSpin {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -420; }
+    }
+    @keyframes orbitSlow {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 320; }
+    }
+    @keyframes floatGlow {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 0.85; }
+    }
+    .dot-live { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
+    .disk-fast { stroke-dasharray: 120 45 55 35 90 75; animation: orbitSpin 11s linear infinite; }
+    .disk-slow { stroke-dasharray: 70 50 40 60 100 40; animation: orbitSlow 17s linear infinite; }
+    .halo { animation: floatGlow 5s ease-in-out infinite; }
+    .s1 { animation: twinkle 3.6s ease-in-out infinite; }
+    .s2 { animation: twinkle 4.8s ease-in-out 1.2s infinite; }
+    .s3 { animation: twinkle 5.4s ease-in-out 2.1s infinite; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="920" height="310" rx="18" fill="#0d0d11"/>
+
+    <!-- Subtle architectural grid lines -->
+    <line x1="0" y1="54" x2="920" y2="54" stroke="#23232a" stroke-width="1" stroke-opacity="0.7"/>
+    <line x1="600" y1="54" x2="600" y2="310" stroke="#23232a" stroke-width="1" stroke-opacity="0.45"/>
+
+    <!-- Micro starfield on cosmic side -->
+    <circle cx="642" cy="86" r="1.2" fill="#e4e4e7" class="s1"/>
+    <circle cx="855" cy="96" r="1.5" fill="#e4e4e7" class="s2"/>
+    <circle cx="668" cy="264" r="1.1" fill="#e4e4e7" class="s3"/>
+    <circle cx="874" cy="248" r="1.4" fill="#e4e4e7" class="s1"/>
+    <circle cx="722" cy="78" r="1" fill="#e4e4e7" class="s2"/>
+    <circle cx="818" cy="278" r="1.2" fill="#e4e4e7" class="s3"/>
+    <circle cx="622" cy="182" r="1" fill="#e4e4e7" class="s2"/>
+
+    <!-- Top editorial bar -->
+    <text x="36" y="33" fill="#52525b" font-size="11.5" letter-spacing="1.8" class="mono">01 / EVENT HORIZON</text>
+    <circle cx="718" cy="29" r="4" fill="#10b981" class="dot-live"/>
+    <text x="730" y="33" fill="#a1a1aa" font-size="11.5" letter-spacing="0.8" class="mono">BUILDING · INDIA (IST)</text>
+
+    <!-- Left editorial typography (sb.infirals.in vibe) -->
+    <text x="36" y="126" fill="#fafafa" font-size="44" font-weight="600" letter-spacing="-1.2" class="sans">deepanshu sahu</text>
+    <text x="38" y="160" fill="#a1a1aa" font-size="18.5" font-style="italic" class="serif">building ideas into reality, exploring the universe along the way.</text>
+
+    <text x="38" y="202" fill="#a1a1aa" font-size="13.5" class="sans">Founder &amp; Lead Engineer at <tspan fill="#fafafa" font-weight="600">INFIRALS</tspan> and <tspan fill="#fafafa" font-weight="600">xSkill</tspan>.</text>
+    <text x="38" y="224" fill="#a1a1aa" font-size="13.5" class="sans">Shipping full-stack web platforms while pursuing M.Tech CSE · <tspan fill="#f59e0b">@SBlockGamer</tspan></text>
+
+    <!-- Minimal monochrome status pills -->
+    <g transform="translate(38, 250)">
+      <rect x="0" y="0" width="122" height="28" rx="14" fill="#141419" stroke="#23232a" stroke-width="1"/>
+      <circle cx="15" cy="14" r="3.2" fill="#f59e0b"/>
+      <text x="26" y="18" fill="#fafafa" font-size="11.5" class="mono">infirals.in</text>
+
+      <rect x="132" y="0" width="154" height="28" rx="14" fill="#141419" stroke="#23232a" stroke-width="1"/>
+      <circle cx="147" cy="14" r="3.2" fill="#10b981"/>
+      <text x="158" y="18" fill="#fafafa" font-size="11.5" class="mono">xskill.infirals.in</text>
+
+      <rect x="296" y="0" width="136" height="28" rx="14" fill="#141419" stroke="#23232a" stroke-width="1"/>
+      <circle cx="311" cy="14" r="3.2" fill="#a1a1aa"/>
+      <text x="322" y="18" fill="#fafafa" font-size="11.5" class="mono">sb.infirals.in</text>
+    </g>
+
+    <!-- Right side: Animated Black Hole / Event Horizon (matching sb.infirals.in & LinkedIn banner) -->
+    <g transform="translate(760, 180)">
+      <!-- Gravitational ambient halo -->
+      <ellipse cx="0" cy="0" rx="135" ry="96" fill="url(#bhGlow)" class="halo"/>
+
+      <!-- Back upper lensing arc -->
+      <path d="M -68 -4 A 68 62 0 0 1 68 -4" stroke="url(#ringGrad)" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.82"/>
+      <path d="M -54 -2 A 54 48 0 0 1 54 -2" stroke="#fef08a" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.7"/>
+
+      <!-- Tilted outer accretion disk (animated strokes) -->
+      <g transform="rotate(-14)">
+        <ellipse cx="0" cy="4" rx="116" ry="28" stroke="url(#ringGrad)" stroke-width="4.5" fill="none" class="disk-fast"/>
+        <ellipse cx="0" cy="4" rx="94" ry="21" stroke="#fef08a" stroke-width="1.6" fill="none" opacity="0.85" class="disk-slow"/>
+        <ellipse cx="0" cy="5" rx="132" ry="34" stroke="#ea580c" stroke-width="1.2" fill="none" opacity="0.45" class="disk-slow"/>
+      </g>
+
+      <!-- Event horizon shadow core -->
+      <circle cx="0" cy="0" r="41" fill="#030305" stroke="#f59e0b" stroke-width="1.4" stroke-opacity="0.75"/>
+      <circle cx="0" cy="0" r="37" fill="#030305"/>
+
+      <!-- Front glowing foreground accretion sweep passing in front of shadow -->
+      <g transform="rotate(-14)">
+        <path d="M -116 4 A 116 28 0 0 0 116 4" stroke="url(#ringGrad)" stroke-width="5.2" stroke-linecap="round" fill="none" class="disk-fast"/>
+        <path d="M -90 4 A 90 20 0 0 0 90 4" stroke="#fef08a" stroke-width="1.8" stroke-linecap="round" fill="none" opacity="0.95"/>
+      </g>
+
+      <!-- Minimal astronomical caption -->
+      <text x="0" y="96" text-anchor="middle" fill="#52525b" font-size="10" letter-spacing="1.6" class="mono">EVENT HORIZON · SBLOCK</text>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="918.5" height="308.5" rx="18" stroke="#23232a" stroke-width="1.5" fill="none"/>
+</svg>
