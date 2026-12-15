@@ -7,19 +7,19 @@
 <br /><br />
 
 <div align="center">
-  <a href="https://sb.infirals.in"><img src="./assets/btn-portfolio.svg" height="52" alt="Portfolio — sb.infirals.in" /></a>
+  <a href="https://sb.infirals.in"><img src="./assets/btn-portfolio.svg" height="52" alt="Portfolio: sb.infirals.in" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://infirals.in"><img src="./assets/btn-infirals.svg" height="52" alt="INFIRALS — infirals.in" /></a>
+  <a href="https://infirals.in"><img src="./assets/btn-infirals.svg" height="52" alt="INFIRALS: infirals.in" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://xskill.infirals.in"><img src="./assets/btn-xskill.svg" height="52" alt="xSkill — xskill.infirals.in" /></a>
+  <a href="https://xskill.infirals.in"><img src="./assets/btn-xskill.svg" height="52" alt="xSkill: xskill.infirals.in" /></a>
 
   <br /><br />
 
-  <a href="https://www.linkedin.com/in/deepanshusahu0412/"><img src="./assets/btn-linkedin.svg" height="52" alt="LinkedIn — deepanshusahu0412" /></a>
+  <a href="https://www.linkedin.com/in/deepanshusahu0412/"><img src="./assets/btn-linkedin.svg" height="52" alt="LinkedIn: deepanshusahu0412" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@SBlockGamer"><img src="./assets/btn-youtube.svg" height="52" alt="YouTube — @SBlockGamer" /></a>
+  <a href="https://www.youtube.com/@SBlockGamer"><img src="./assets/btn-youtube.svg" height="52" alt="YouTube: @SBlockGamer" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:onoto@infirals.in"><img src="./assets/btn-email.svg" height="52" alt="Email — onoto@infirals.in" /></a>
+  <a href="mailto:onoto@infirals.in"><img src="./assets/btn-email.svg" height="52" alt="Email: onoto@infirals.in" /></a>
 </div>
 
 <br /><br />
@@ -52,7 +52,7 @@ I started writing code back in **Class 7** and fell in love with building things
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/h-infirals-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/h-infirals-light.svg" />
-  <img alt="INFIRALS — gaming, esports and creators" src="./assets/h-infirals-dark.svg" height="44" />
+  <img alt="INFIRALS: gaming, esports and creators" src="./assets/h-infirals-dark.svg" height="44" />
 </picture>
 
 <br /><br />
@@ -66,17 +66,17 @@ I started writing code back in **Class 7** and fell in love with building things
       <br />
       <p><strong>What is live right now:</strong></p>
       <ul>
-        <li><a href="https://infirals.in/esports"><strong>Live Esports Hub</strong></a> — live feeds, tournament schedules, match stats, rankings, and past results across <strong>7 games</strong> (<code>BGMI</code>, <code>PUBG Mobile</code>, <code>Free Fire MAX</code>, <code>COD Mobile</code>, <code>VALORANT</code>, <code>CS2</code>, and <code>PUBG PC</code>).</li>
-        <li><strong>Offline LAN &amp; Community Events</strong> — organizing tournaments and spotlighting Indian competitive gaming.</li>
-        <li><a href="https://infirals.in/creators"><strong>Creators Program</strong></a> — helping official creators collaborate on events, grow channels, and connect with sponsorships.</li>
-        <li><a href="https://infirals.in/realms"><strong>Minecraft Realms &amp; Editorial</strong></a> — our archived SMP worlds (<code>INFIRALS SMP</code>, <code>Half Heart SMP</code>, <code>Spirals MC</code>) plus <strong>125+</strong> gaming news stories and technical server guides.</li>
+        <li><a href="https://infirals.in/esports"><strong>Live Esports Hub</strong></a>: live feeds, tournament schedules, match stats, rankings, and past results across <strong>7 games</strong> (<code>BGMI</code>, <code>PUBG Mobile</code>, <code>Free Fire MAX</code>, <code>COD Mobile</code>, <code>VALORANT</code>, <code>CS2</code>, and <code>PUBG PC</code>).</li>
+        <li><strong>Offline LAN &amp; Community Events</strong>: organizing tournaments and spotlighting Indian competitive gaming.</li>
+        <li><a href="https://infirals.in/creators"><strong>Creators Program</strong></a>: helping official creators collaborate on events, grow channels, and connect with sponsorships.</li>
+        <li><a href="https://infirals.in/realms"><strong>Minecraft Realms &amp; Editorial</strong></a>: our archived SMP worlds (<code>INFIRALS SMP</code>, <code>Half Heart SMP</code>, <code>Spirals MC</code>) plus <strong>125+</strong> gaming news stories and technical server guides.</li>
       </ul>
       <br />
       <p><strong>What we are building next:</strong></p>
       <ul>
-        <li><a href="https://infirals.in/xstudios"><strong>xStudio</strong></a> — a freelance marketplace connecting creators, gaming communities, and businesses with editors, designers, and developers.</li>
-        <li><strong>Minecraft Server &amp; Plugin Hub</strong> — a dedicated place for server voting, rankings, resource packs, and plugins.</li>
-        <li><a href="https://infirals.in/store"><strong>INFIRALS Store</strong></a> — official community merchandise.</li>
+        <li><a href="https://infirals.in/xstudios"><strong>xStudio</strong></a>: a freelance marketplace connecting creators, gaming communities, and businesses with editors, designers, and developers.</li>
+        <li><strong>Minecraft Server &amp; Plugin Hub</strong>: a dedicated place for server voting, rankings, resource packs, and plugins.</li>
+        <li><a href="https://infirals.in/store"><strong>INFIRALS Store</strong></a>: official community merchandise.</li>
       </ul>
     </td>
     <td width="38%" align="center" valign="middle">
@@ -98,7 +98,7 @@ I started writing code back in **Class 7** and fell in love with building things
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/h-xskill-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/h-xskill-light.svg" />
-  <img alt="xSkill — open education without paywalls" src="./assets/h-xskill-dark.svg" height="44" />
+  <img alt="xSkill: open education without paywalls" src="./assets/h-xskill-dark.svg" height="44" />
 </picture>
 
 <br /><br />
@@ -119,11 +119,11 @@ I started writing code back in **Class 7** and fell in love with building things
       <br />
       <p><strong>Live library today:</strong></p>
       <ul>
-        <li><a href="https://xskill.infirals.in/notes"><strong>Open Study Notes</strong></a> — <strong>31 subjects</strong> and <strong>991 chapter notes</strong> covering CBSE Classes 8 to 12 plus Computer Science (<code>C</code>, <code>C++</code>, <code>Java</code>, <code>Python</code>, <code>JavaScript</code>, <code>SQL</code>) with Hinglish intuition and verified code outputs.</li>
-        <li><a href="https://xskill.infirals.in/practice"><strong>Practice Arena &amp; CBT Mocks</strong></a> — <strong>719 quizzes</strong>, <strong>10 full-syllabus timed OMR mocks</strong>, and <strong>3,080 server-graded questions</strong> with optional <code>+4 / -1</code> marking.</li>
-        <li><a href="https://xskill.infirals.in/pyq"><strong>Official PYQ Workbench</strong></a> — <strong>128 verified CBSE, JEE Main, NCERT &amp; GATE past papers</strong> paired with official marking schemes inside a split-view browser PDF reader.</li>
-        <li><a href="https://xskill.infirals.in/books/3d"><strong>Books &amp; Walkable 3D Library</strong></a> — <strong>41 curated books</strong> (20 free official editions) across <strong>3 interactive Three.js reading rooms</strong>.</li>
-        <li><strong>Personal Study Studio (Optional Free SSO)</strong> — analytics, weak-subject tracking, sticky-note weekly timetable, and shareable stationery progress cards.</li>
+        <li><a href="https://xskill.infirals.in/notes"><strong>Open Study Notes</strong></a>: <strong>31 subjects</strong> and <strong>991 chapter notes</strong> covering CBSE Classes 8 to 12 plus Computer Science (<code>C</code>, <code>C++</code>, <code>Java</code>, <code>Python</code>, <code>JavaScript</code>, <code>SQL</code>) with Hinglish intuition and verified code outputs.</li>
+        <li><a href="https://xskill.infirals.in/practice"><strong>Practice Arena &amp; CBT Mocks</strong></a>: <strong>719 quizzes</strong>, <strong>10 full-syllabus timed OMR mocks</strong>, and <strong>3,080 server-graded questions</strong> with optional <code>+4 / -1</code> marking.</li>
+        <li><a href="https://xskill.infirals.in/pyq"><strong>Official PYQ Workbench</strong></a>: <strong>128 verified CBSE, JEE Main, NCERT &amp; GATE past papers</strong> paired with official marking schemes inside a split-view browser PDF reader.</li>
+        <li><a href="https://xskill.infirals.in/books/3d"><strong>Books &amp; Walkable 3D Library</strong></a>: <strong>41 reference books</strong> (20 free official editions) across <strong>3 interactive Three.js reading rooms</strong>.</li>
+        <li><strong>Personal Study Studio (Optional Free SSO)</strong>: analytics, weak-subject tracking, sticky-note weekly timetable, and shareable stationery progress cards.</li>
       </ul>
     </td>
   </tr>
