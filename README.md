@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://sb.infirals.in">
-    <img src="./assets/hero-hi.gif" alt="Hi, I'm Deepanshu! aka SBlock" width="100%" />
+    <img src="./assets/hero-slim.png" alt="Hi, I'm Deepanshu! aka SBlock" width="100%" />
   </a>
 </div>
 
@@ -59,34 +59,21 @@ I started writing code back in **Class 7** and fell in love with building things
 
 <br /><br />
 
-<table>
-  <tr>
-    <td width="67%" valign="top">
-      <p>
-        I started <a href="https://infirals.in"><strong>infirals.in</strong></a> in <strong>2023</strong> as a home for Indian gamers and content creators. What began around Minecraft servers has grown into a multi-product platform connected by <ins>one shared INFIRALS account</ins>.
-      </p>
-      <p><strong>Live right now:</strong></p>
-      <ul>
-        <li><img src="./assets/ic-trophy.svg" width="17" align="absmiddle" /> &nbsp;<a href="https://infirals.in/esports"><strong>Live Esports Hub</strong></a>: live feeds, tournament schedules, match stats, rankings, and past results across <strong>7 games</strong> (<code>BGMI</code>, <code>PUBG Mobile</code>, <code>Free Fire MAX</code>, <code>COD Mobile</code>, <code>VALORANT</code>, <code>CS2</code>, and <code>PUBG PC</code>).</li>
-        <li><img src="./assets/ic-game.svg" width="17" align="absmiddle" /> &nbsp;<strong>Offline LAN &amp; Community Events</strong>: organizing tournaments and spotlighting Indian competitive gaming.</li>
-        <li><img src="./assets/ic-yt.svg" width="17" align="absmiddle" /> &nbsp;<a href="https://infirals.in/creators"><strong>Creators Program</strong></a>: helping official creators collaborate on events, grow channels, and connect with sponsorships.</li>
-        <li><img src="./assets/ic-spark.svg" width="17" align="absmiddle" /> &nbsp;<a href="https://infirals.in/realms"><strong>Minecraft Realms &amp; Editorial</strong></a>: our archived SMP worlds (<code>INFIRALS SMP</code>, <code>Half Heart SMP</code>, <code>Spirals MC</code>) plus <strong>125+</strong> gaming news stories and technical guides.</li>
-      </ul>
-      <p><strong>Building next:</strong></p>
-      <ul>
-        <li><a href="https://infirals.in/xstudios"><strong>xStudio</strong></a>: a freelance marketplace connecting creators, gaming communities, and businesses with editors, designers, and developers.</li>
-        <li><strong>Minecraft Server &amp; Plugin Hub</strong>: a dedicated hub for server voting, rankings, resource packs, and plugins, plus the <a href="https://infirals.in/store"><strong>INFIRALS Store</strong></a>.</li>
-      </ul>
-    </td>
-    <td width="33%" align="center" valign="middle">
-      <a href="https://infirals.in">
-        <img src="./assets/infirals-anim.gif" alt="Deepanshu INFIRALS 2D animated illustration" width="225" />
-      </a>
-      <br /><br />
-      <a href="https://infirals.in"><code>infirals.in</code></a> &nbsp;·&nbsp; <a href="https://infirals.in/esports"><code>/esports</code></a> &nbsp;·&nbsp; <a href="https://infirals.in/creators"><code>/creators</code></a>
-    </td>
-  </tr>
-</table>
+I started [**infirals.in**](https://infirals.in) in **2023** as a home for Indian gamers and content creators. What began around Minecraft servers has grown into a multi-product platform connected by <ins>one shared INFIRALS account</ins>.
+
+**Live right now:**
+
+- <img src="./assets/ic-trophy.svg" width="18" align="absmiddle" /> &nbsp;[**Live Esports Hub**](https://infirals.in/esports): live feeds, tournament schedules, match stats, rankings, and past results across **7 games** (`BGMI`, `PUBG Mobile`, `Free Fire MAX`, `COD Mobile`, `VALORANT`, `CS2`, and `PUBG PC`).
+- <img src="./assets/ic-game.svg" width="18" align="absmiddle" /> &nbsp;**Offline LAN & Community Events:** organizing tournaments and spotlighting Indian competitive gaming.
+- <img src="./assets/ic-yt.svg" width="18" align="absmiddle" /> &nbsp;[**Creators Program**](https://infirals.in/creators): helping official creators collaborate on events, grow channels, and connect with sponsorships.
+- <img src="./assets/ic-spark.svg" width="18" align="absmiddle" /> &nbsp;[**Minecraft Realms & Editorial**](https://infirals.in/realms): our archived SMP worlds (`INFIRALS SMP`, `Half Heart SMP`, `Spirals MC`) plus **125+** gaming news stories and technical guides.
+
+**Building next:**
+
+- [**xStudio**](https://infirals.in/xstudios): a freelance marketplace connecting creators, gaming communities, and businesses with editors, designers, and developers.
+- **Minecraft Server & Plugin Hub:** a dedicated hub for server voting, rankings, resource packs, and plugins, plus the [**INFIRALS Store**](https://infirals.in/store).
+
+Explore: [`infirals.in`](https://infirals.in) &nbsp;·&nbsp; [`/esports`](https://infirals.in/esports) &nbsp;·&nbsp; [`/creators`](https://infirals.in/creators) &nbsp;·&nbsp; [`/realms`](https://infirals.in/realms) &nbsp;·&nbsp; [`/xstudios`](https://infirals.in/xstudios)
 
 <br />
 
@@ -108,30 +95,17 @@ I started writing code back in **Class 7** and fell in love with building things
 
 <br /><br />
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="middle">
-      <a href="https://xskill.infirals.in">
-        <img src="./assets/xskill-anim.gif" alt="Deepanshu xSkill 2D animated study illustration" width="225" />
-      </a>
-      <br /><br />
-      <a href="https://xskill.infirals.in/notes"><code>/notes</code></a> &nbsp;·&nbsp; <a href="https://xskill.infirals.in/practice"><code>/practice</code></a> &nbsp;·&nbsp; <a href="https://xskill.infirals.in/pyq"><code>/pyq</code></a> &nbsp;·&nbsp; <a href="https://xskill.infirals.in/books/3d"><code>/books/3d</code></a>
-    </td>
-    <td width="67%" valign="top">
-      <p>
-        Most Indian study sites are cluttered with ads, rough notes, or forced login popups. Under INFIRALS, I built <a href="https://xskill.infirals.in"><strong>xSkill</strong></a> as a calm, <ins>100% open study workspace with zero login wall</ins>.
-      </p>
-      <p><strong>Live library today:</strong></p>
-      <ul>
-        <li><img src="./assets/ic-notes.svg" width="17" align="absmiddle" /> &nbsp;<a href="https://xskill.infirals.in/notes"><strong>Open Study Notes</strong></a>: <strong>31 subjects</strong> and <strong>991 chapter notes</strong> covering CBSE Classes 8 to 12 plus Computer Science (<code>C</code>, <code>C++</code>, <code>Java</code>, <code>Python</code>, <code>JavaScript</code>, <code>SQL</code>) with Hinglish intuition and verified code outputs.</li>
-        <li><img src="./assets/ic-code.svg" width="17" align="absmiddle" /> &nbsp;<a href="https://xskill.infirals.in/practice"><strong>Practice Arena &amp; CBT Mocks</strong></a>: <strong>719 quizzes</strong>, <strong>10 full-syllabus timed OMR mocks</strong>, and <strong>3,080 server-graded questions</strong> with optional <code>+4 / -1</code> marking.</li>
-        <li><img src="./assets/ic-pyq.svg" width="17" align="absmiddle" /> &nbsp;<a href="https://xskill.infirals.in/pyq"><strong>Official PYQ Workbench</strong></a>: <strong>128 verified CBSE, JEE Main, NCERT &amp; GATE past papers</strong> paired with official marking schemes inside a split-view browser PDF reader.</li>
-        <li><img src="./assets/ic-books.svg" width="17" align="absmiddle" /> &nbsp;<a href="https://xskill.infirals.in/books/3d"><strong>Books &amp; Walkable 3D Library</strong></a>: <strong>41 reference books</strong> (20 free official editions) across <strong>3 interactive Three.js reading rooms</strong>.</li>
-        <li><img src="./assets/ic-spark.svg" width="17" align="absmiddle" /> &nbsp;<strong>Personal Study Studio (Optional Free SSO)</strong>: analytics, weak-subject tracking, sticky-note weekly timetable, and shareable stationery progress cards.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+Most Indian study sites are cluttered with ads, rough notes, or forced login popups. Under INFIRALS, I built [**xSkill**](https://xskill.infirals.in) as a calm, <ins>100% open study workspace with zero login wall</ins>.
+
+**Live library today:**
+
+- <img src="./assets/ic-notes.svg" width="18" align="absmiddle" /> &nbsp;[**Open Study Notes**](https://xskill.infirals.in/notes): **31 subjects** and **991 chapter notes** covering CBSE Classes 8 to 12 plus Computer Science (`C`, `C++`, `Java`, `Python`, `JavaScript`, `SQL`) with Hinglish intuition and verified code outputs.
+- <img src="./assets/ic-code.svg" width="18" align="absmiddle" /> &nbsp;[**Practice Arena & CBT Mocks**](https://xskill.infirals.in/practice): **719 quizzes**, **10 full-syllabus timed OMR mocks**, and **3,080 server-graded questions** with optional `+4 / -1` marking.
+- <img src="./assets/ic-pyq.svg" width="18" align="absmiddle" /> &nbsp;[**Official PYQ Workbench**](https://xskill.infirals.in/pyq): **128 verified CBSE, JEE Main, NCERT & GATE past papers** paired with official marking schemes inside a split-view browser PDF reader.
+- <img src="./assets/ic-books.svg" width="18" align="absmiddle" /> &nbsp;[**Books & Walkable 3D Library**](https://xskill.infirals.in/books/3d): **41 reference books** (20 free official editions) across **3 interactive Three.js reading rooms**.
+- <img src="./assets/ic-spark.svg" width="18" align="absmiddle" /> &nbsp;**Personal Study Studio (Optional Free SSO):** analytics, weak-subject tracking, sticky-note weekly timetable, and shareable stationery progress cards.
+
+Explore: [`xskill.infirals.in`](https://xskill.infirals.in) &nbsp;·&nbsp; [`/notes`](https://xskill.infirals.in/notes) &nbsp;·&nbsp; [`/practice`](https://xskill.infirals.in/practice) &nbsp;·&nbsp; [`/pyq`](https://xskill.infirals.in/pyq) &nbsp;·&nbsp; [`/books/3d`](https://xskill.infirals.in/books/3d)
 
 <br />
 
@@ -212,12 +186,6 @@ I started writing code back in **Class 7** and fell in love with building things
     <source media="(prefers-color-scheme: light)" srcset="./assets/h-connect-light.svg" />
     <img alt="let's connect" src="./assets/h-connect-dark.svg" height="40" />
   </picture>
-
-  <br /><br />
-
-  <a href="https://sb.infirals.in">
-    <img src="./assets/ink-peace.png" alt="Deepanshu peace sign" width="96" />
-  </a>
 
   <br /><br />
 
