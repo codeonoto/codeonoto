@@ -1,7 +1,7 @@
-<svg width="312" height="44" viewBox="0 0 312 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="716" height="48" viewBox="0 0 716 48" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Caveat", cursive, Georgia, serif; font-style: italic; }
+    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive, Georgia, serif; font-style: italic; }
   </style>
-  <path d="M 6 33 Q 156 28 298 34" stroke="#6ee7b7" stroke-width="11" stroke-linecap="round" stroke-opacity="0.28"/>
-  <text x="10" y="31" fill="#f4f4f5" font-size="23" font-weight="500" letter-spacing="0.2" class="hand">building xskill ~</text>
+  <path d="M 8 36 Q 358 31 700 37" stroke="#6ee7b7" stroke-width="12" stroke-linecap="round" stroke-opacity="0.34"/>
+  <text x="12" y="34" fill="#f4f4f5" font-size="25" font-weight="600" letter-spacing="0.2" class="hand">xSkill · open education without paywalls ~</text>
 </svg>
