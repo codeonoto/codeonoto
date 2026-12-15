@@ -1,0 +1,7 @@
+<svg width="524" height="48" viewBox="0 0 524 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive, Georgia, serif; font-style: italic; }
+  </style>
+  <path d="M 8 36 Q 262 31 508 37" stroke="#c4b5fd" stroke-width="12" stroke-linecap="round" stroke-opacity="0.52"/>
+  <text x="12" y="34" fill="#18181b" font-size="25" font-weight="600" letter-spacing="0.2" class="hand">github streak &amp; activity ~</text>
+</svg>
